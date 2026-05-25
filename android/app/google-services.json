@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510836427346",
+    "project_id": "spendlynotifications",
+    "storage_bucket": "spendlynotifications.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510836427346:android:cd1014d88bc026efa1ad8b",
+        "android_client_info": {
+          "package_name": "com.example.spendly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHoZ-oepqY_81K4ORtSZaMWNmPCkXUswY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
